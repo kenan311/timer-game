@@ -1,0 +1,5 @@
+node_modules/
+.next/
+dev-server.log
+dev-server.err
+*.tsbuildinfo
